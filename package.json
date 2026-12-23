@@ -18,8 +18,16 @@
     "vite",
     "webpack"
   ],
+  "homepage": "https://github.com/yundu-ai/shipmap#readme",
+  "bugs": {
+    "url": "https://github.com/yundu-ai/shipmap/issues"
+  },
   "license": "LicenseRef-MITNC-1.0",
   "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yundu-ai/shipmap.git"
+  },
   "files": [
     "dist"
   ],
@@ -65,6 +73,10 @@
       "import": "./dist/adapters/bun.js"
     }
   },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
@@ -72,7 +84,9 @@
     "lint": "oxlint",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "prepublishOnly": "pnpm run typecheck && pnpm run lint && pnpm run test && pnpm run build"
+    "prepublishOnly": "pnpm run typecheck && pnpm run lint && pnpm run test && pnpm run build",
+    "release:dry-run": "pnpm run format:check && pnpm publish --dry-run --no-git-checks --access public && pnpm pack --dry-run",
+    "pre-commit": "oxfmt --write . && oxlint --fix"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

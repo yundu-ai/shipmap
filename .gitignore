@@ -31,3 +31,5 @@ yarn.lock
 .vite-inspect
 tsconfig.tsbuildinfo
 tsconfig.node.tsbuildinfo
+
+docs/release.md
