@@ -12,7 +12,8 @@
   </defs>
   <rect width="840" height="316" rx="2" fill="#14100c"/>
   <g clip-path="url(#hero-clip)">
-    <text x="500" y="255" font-family="'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="200" font-weight="800" letter-spacing="-8" fill="#2c221a" opacity="0.72">MAP</text>
+    <text x="484" y="166" font-family="'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="124" font-weight="800" letter-spacing="-4" fill="#2c221a" opacity="0.52">SHIP</text>
+    <text x="518" y="286" font-family="'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="124" font-weight="800" letter-spacing="-4" fill="#2c221a" opacity="0.68">MAP</text>
     <g fill="#d07a45" opacity="0.28">
       <circle cx="776" cy="40" r="2"/><circle cx="792" cy="40" r="2"/><circle cx="808" cy="40" r="2"/>
       <circle cx="776" cy="56" r="2"/><circle cx="792" cy="56" r="2"/><circle cx="808" cy="56" r="2"/>
